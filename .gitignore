@@ -1,0 +1,23 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data folders (avoid large files)
+data/raw/
+data/interim/
+data/processed/
+
+# Keep only sample data
+!data/sample/
+
+# Models (optional - remove if you want to upload .pkl)
+# models/*.pkl
+
+# Environment files
+.env
+
+# OS files
+.DS_Store
